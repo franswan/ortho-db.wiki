@@ -1,5 +1,9 @@
 Welcome to the ortho-db wiki!
 
+See the README for an overview of the project. 
+
+In addition to the example projects suggested below, see this list of [use cases](https://github.com/franswan/ortho-db/wiki/Use-Case---Project-Ideas) to get a broader idea of what is possible.
+
 
 ## Example Projects
 
