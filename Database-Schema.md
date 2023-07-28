@@ -1,4 +1,4 @@
-``// Define the schema for the Ortho-DB database
+`// Define the schema for the Ortho-DB database
 
 // Table for storing individual texts
 model Text {
@@ -91,5 +91,4 @@ model LiturgicalText {
 
   // Relationships
   texts     Text[]
-}
-``
+}`
